@@ -13,7 +13,7 @@ const photos = [
     { filename: 'IMG_20241019_111237.jpg', caption: 'Our journey' },
     { filename: 'IMG_20241019_111239.jpg', caption: 'Love in every moment' },
     { filename: 'IMG_20241019_130756.jpg', caption: 'Memories to treasure' },
-    { filename: 'WhatsApp Image 2026-01-24 at 2.36.48 PM.jpeg', caption: 'Recent memories' }
+    { filename: 'whatsapp..jpeg', caption: 'Recent memories' }
 ];
 
 // Initialize Photo Gallery
